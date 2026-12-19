@@ -1,4 +1,4 @@
-`# Analisis Hubungan GDP per Kapita dan Tingkat Kebahagiaan Negara`
+# Analisis Hubungan GDP per Kapita dan Tingkat Kebahagiaan Negara
 
 Project mata kuliah Statistika — Kelompok 6, Universitas Esa Unggul, 2026.
 
